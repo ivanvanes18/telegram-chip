@@ -1,0 +1,11 @@
+kind: skill-provenance
+skill: telegram-chip
+installed_as: local
+origin_class: openclaw-import
+source_url: unknown
+source_commit: unknown
+installed_at: unknown
+installed_by: unknown
+provenance_added_at: 2026-06-07T14:34:21.896927+00:00
+provenance_added_by: Reyna/Hermes
+notes: Imported/adapted into Hermes local skills under openclaw-imports or related module; exact upstream URL/commit not recorded at install time.
